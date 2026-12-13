@@ -1,0 +1,49 @@
+package mod.azure.doom.client.render.mobs.fodder;
+
+import com.mojang.blaze3d.vertex.PoseStack;
+import com.mojang.math.Axis;
+import mod.azure.doom.azcompat.client.BlockAndItemGeoLayer;
+import mod.azure.azurelib.model.AzBone;
+import mod.azure.doom.client.models.mobs.fodder.PossessedWorkerModel;
+import mod.azure.doom.client.render.mobs.DoomMobRender;
+import mod.azure.doom.entities.tierfodder.PossessedScientistEntity;
+import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.world.item.ItemDisplayContext;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import org.jetbrains.annotations.Nullable;
+
+public class PossessedWorkerRender extends DoomMobRender<PossessedScientistEntity> {
+
+    public PossessedWorkerRender(EntityRendererProvider.Context renderManagerIn) {
+        super(renderManagerIn, new PossessedWorkerModel());
+        addRenderLayer(new BlockAndItemGeoLayer<>(this) {
+            @Nullable
+            @Override
+            protected ItemStack getStackForBone(AzBone bone, PossessedScientistEntity animatable) {
+                return switch (bone.getName()) {
+                    case "Left_forearm" -> new ItemStack(Items.POTION);
+                    default -> null;
+                };
+            }
+
+            @Override
+            protected ItemDisplayContext getTransformTypeForStack(AzBone bone, ItemStack stack, PossessedScientistEntity animatable) {
+                return switch (bone.getName()) {
+                    default -> ItemDisplayContext.THIRD_PERSON_RIGHT_HAND;
+                };
+            }
+
+            @Override
+            protected void renderStackForBone(PoseStack poseStack, AzBone bone, ItemStack stack, PossessedScientistEntity animatable, Object bufferSource, float partialTick, int packedLight, int packedOverlay) {
+                poseStack.rotate(Axis.XP.rotationDegrees(0));
+                poseStack.rotate(Axis.YP.rotationDegrees(-30));
+                poseStack.rotate(Axis.ZP.rotationDegrees(0));
+                poseStack.translate(0.02D, -0.8D, -0.1D);
+                super.renderStackForBone(poseStack, bone, stack, animatable, bufferSource, partialTick, packedLight,
+                        packedOverlay);
+            }
+        });
+    }
+
+}

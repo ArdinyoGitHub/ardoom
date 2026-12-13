@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "silly_doom_mod:blocks/suitore",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "silly_doom_mod:suit_parts"
+        }
+      ]
+    }
+  ]
+}

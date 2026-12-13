@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "silly_doom_mod:soulcube"
+    },
+    "title": {
+      "translate": "doom.achievement.hell_church"
+    },
+    "description": {
+      "translate": "doom.achievement.hell_church.desc"
+    },
+    "frame": "challenge"
+  },
+  "parent": "minecraft:nether/root",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "silly_doom_mod:hell_church"
+            }
+          }
+        }
+      }
+    }
+  }
+}

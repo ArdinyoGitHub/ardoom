@@ -1,0 +1,13 @@
+{
+  "type": "silly_doom_mod:mobspawns",
+  "biomes": "#silly_doom_mod:makyr_biomes",
+  "spawn": {
+    "type": "silly_doom_mod:maykr_drone",
+    "weight": 15,
+    "count": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 1,
+      "max_inclusive": 2
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "silly_doom_mod:block/suitore",
+    "up": "silly_doom_mod:block/suitore",
+    "north": "silly_doom_mod:block/suitore",
+    "east": "silly_doom_mod:block/suitore",
+    "south": "silly_doom_mod:block/suitore",
+    "west": "silly_doom_mod:block/suitore",
+    "particle": "silly_doom_mod:block/suitore"
+  }
+}

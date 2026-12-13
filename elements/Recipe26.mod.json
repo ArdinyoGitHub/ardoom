@@ -1,0 +1,29 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "Items.ROTTEN_FLESH",
+      "Items.ROTTEN_FLESH",
+      "Items.ROTTEN_FLESH",
+      "Items.ROTTEN_FLESH",
+      "Items.ROTTEN_FLESH",
+      "Items.ROTTEN_FLESH",
+      "Items.ROTTEN_FLESH",
+      "Items.ROTTEN_FLESH",
+      "Items.ROTTEN_FLESH"
+    ],
+    "recipeReturnStack": "CUSTOM:DemonMeat",
+    "name": "recipe_26",
+    "namespace": "mod"
+  }
+}

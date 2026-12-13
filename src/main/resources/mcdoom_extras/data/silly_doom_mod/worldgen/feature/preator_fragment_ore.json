@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:ore",
+  "size": 8,
+  "discard_chance_on_air_exposure": 0,
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "minecraft:netherrack"
+      },
+      "state": "silly_doom_mod:doom_ore"
+    },
+    {
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "minecraft:soul_sand"
+      },
+      "state": "silly_doom_mod:doom_ore"
+    },
+    {
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "minecraft:soul_soil"
+      },
+      "state": "silly_doom_mod:doom_ore"
+    },
+    {
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "minecraft:blackstone"
+      },
+      "state": "silly_doom_mod:doom_ore"
+    }
+  ]
+}

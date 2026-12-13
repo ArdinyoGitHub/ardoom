@@ -1,0 +1,12 @@
+{
+  "wants": {
+    "id": "silly_doom_mod:crucibleshard",
+    "count": 10
+  },
+  "gives": {
+    "id": "silly_doom_mod:shotgun"
+  },
+  "max_uses": 3,
+  "xp": 5,
+  "reputation_discount": 0.05
+}

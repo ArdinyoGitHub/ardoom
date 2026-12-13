@@ -1,0 +1,39 @@
+{
+  "_fv": 92,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Sword",
+    "renderType": 0,
+    "blockingRenderType": 0,
+    "texture": "crucible_halmerd",
+    "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
+    "name": "Crucible Halberd",
+    "rarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "creativeTabs": [
+      "CUSTOM:Lqdm"
+    ],
+    "efficiency": 21.0,
+    "attackSpeed": 1.9,
+    "enchantability": 24,
+    "damageVsEntity": 197.0,
+    "usageCount": 41,
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "repairItems": [
+      "Items.LAVA_BUCKET",
+      "Blocks.OBSIDIAN",
+      "CUSTOM:Crucibleshard"
+    ],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false
+  }
+}

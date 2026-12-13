@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "silly_doom_mod:phobos_doom_boots"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "@",
+    "#"
+  ],
+  "key": {
+    "#": "minecraft:gold_block",
+    "@": "silly_doom_mod:doom_boots"
+  }
+}

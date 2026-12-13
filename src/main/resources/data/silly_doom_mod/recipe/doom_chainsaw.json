@@ -1,0 +1,16 @@
+{
+  "type": "silly_doom_mod:gun_table",
+  "result": {
+    "id": "silly_doom_mod:doom_chainsaw"
+  },
+  "ingredients": [
+    {
+      "ingredient": "minecraft:iron_ingot",
+      "count": 3
+    },
+    {
+      "ingredient": "silly_doom_mod:gas_barrel",
+      "count": 1
+    }
+  ]
+}

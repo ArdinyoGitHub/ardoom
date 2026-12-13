@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bab",
+    "cd "
+  ],
+  "key": {
+    "a": "silly_doom_mod:obsidianshard",
+    "b": "silly_doom_mod:crucibleshard",
+    "c": "silly_doom_mod:argent_tube_full",
+    "d": "silly_doom_mod:cruciblehandle"
+  },
+  "result": {
+    "id": "silly_doom_mod:cruciblepickaxe",
+    "count": 1
+  }
+}

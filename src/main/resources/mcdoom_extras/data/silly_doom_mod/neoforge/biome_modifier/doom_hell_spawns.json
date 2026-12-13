@@ -1,0 +1,375 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#silly_doom_mod:doom_hell_biomes",
+  "spawners": [
+    {
+      "type": "silly_doom_mod:lost_soul",
+      "weight": 30,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "silly_doom_mod:doom_imp",
+      "weight": 30,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "silly_doom_mod:pinky",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:spectre",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:cacodemon",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:archvile",
+      "weight": 3,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:baron",
+      "weight": 3,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:mancubus",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:spidermastermind",
+      "weight": 1,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:arachnotron",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:zombieman",
+      "weight": 30,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "silly_doom_mod:revenant",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:stone_imp",
+      "weight": 30,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "silly_doom_mod:chaingunner",
+      "weight": 30,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "silly_doom_mod:doom_marauder",
+      "weight": 3,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:shotgunguy",
+      "weight": 30,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "silly_doom_mod:painelemental",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:hellknight",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:hellknight2016",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:dreadknight",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:cyberdemon",
+      "weight": 3,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:unwilling",
+      "weight": 30,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "silly_doom_mod:possessed_soldier",
+      "weight": 30,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "silly_doom_mod:gore_nest",
+      "weight": 2,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:possessed_scientist",
+      "weight": 30,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "silly_doom_mod:possessed_worker",
+      "weight": 30,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "silly_doom_mod:cueball",
+      "weight": 8,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:mechazombie",
+      "weight": 30,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "silly_doom_mod:prowler",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:iconofsin",
+      "weight": 1,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:gargoyle",
+      "weight": 30,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "silly_doom_mod:arachnotroneternal",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:doom_hunter",
+      "weight": 3,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:whiplash",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:baron2016",
+      "weight": 3,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:firebronebaron",
+      "weight": 3,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:armoredbaron",
+      "weight": 3,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:maykr_drone",
+      "weight": 30,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "silly_doom_mod:spidermastermind2016",
+      "weight": 1,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:blood_maykr",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:motherdemon",
+      "weight": 1,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:tentacle",
+      "weight": 3,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:turret",
+      "weight": 3,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:arch_maykr",
+      "weight": 1,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:summoner",
+      "weight": 3,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:revenant2016",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "silly_doom_mod:gladiator",
+      "weight": 1,
+      "count": 1
+    },
+    {
+      "type": "silly_doom_mod:lost_soul_eternal",
+      "weight": 30,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "silly_doom_mod:carcass",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    }
+  ]
+}

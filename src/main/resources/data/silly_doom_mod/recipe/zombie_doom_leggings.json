@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "silly_doom_mod:zombie_doom_leggings"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "@",
+    "#"
+  ],
+  "key": {
+    "#": "minecraft:rotten_flesh",
+    "@": "silly_doom_mod:doom_leggings"
+  }
+}

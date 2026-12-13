@@ -1,0 +1,38 @@
+{
+  "_fv": 92,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Sword",
+    "renderType": 0,
+    "blockingRenderType": 0,
+    "texture": "crucibleminimum",
+    "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
+    "name": "Crucible Minimum",
+    "rarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "creativeTabs": [
+      "CUSTOM:Lqdm"
+    ],
+    "efficiency": 5.0,
+    "attackSpeed": 10.0,
+    "enchantability": 7,
+    "damageVsEntity": 77.0,
+    "usageCount": 21,
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "repairItems": [
+      "Items.LAVA_BUCKET",
+      "Blocks.OBSIDIAN"
+    ],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false
+  }
+}

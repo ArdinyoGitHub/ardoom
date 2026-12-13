@@ -1,0 +1,20 @@
+{
+  "type": "silly_doom_mod:gun_table",
+  "result": {
+    "id": "silly_doom_mod:chaingun"
+  },
+  "ingredients": [
+    {
+      "ingredient": "silly_doom_mod:argent_energy",
+      "count": 10
+    },
+    {
+      "ingredient": "minecraft:iron_bars",
+      "count": 3
+    },
+    {
+      "ingredient": "silly_doom_mod:argent_plate",
+      "count": 3
+    }
+  ]
+}

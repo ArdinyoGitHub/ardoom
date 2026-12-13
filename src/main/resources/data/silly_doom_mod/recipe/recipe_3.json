@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "ba ",
+    " c "
+  ],
+  "key": {
+    "a": "silly_doom_mod:crucibleshard",
+    "b": "silly_doom_mod:argent_tube_full",
+    "c": "silly_doom_mod:cruciblehandle"
+  },
+  "result": {
+    "id": "silly_doom_mod:cruciblesword",
+    "count": 1
+  }
+}

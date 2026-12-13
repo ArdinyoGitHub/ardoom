@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "silly_doom_mod:ember_doom_leggings"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "@",
+    "#"
+  ],
+  "key": {
+    "#": "minecraft:fire_charge",
+    "@": "silly_doom_mod:doom_leggings"
+  }
+}

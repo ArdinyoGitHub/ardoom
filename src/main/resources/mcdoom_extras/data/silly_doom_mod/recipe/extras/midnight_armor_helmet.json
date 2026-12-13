@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "silly_doom_mod:argent_energy",
+  "base": "silly_doom_mod:midnight_doom_helmet",
+  "addition": "silly_doom_mod:argent_plate",
+  "result": {
+    "id": "silly_doom_mod:midnight_armor_helmet",
+    "count": 1
+  }
+}

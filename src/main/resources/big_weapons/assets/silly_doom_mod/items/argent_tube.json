@@ -1,0 +1,41 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:damage",
+    "scale": 1.0,
+    "entries": [
+      {
+        "threshold": 0.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "silly_doom_mod:item/argent_tube_level_3"
+        }
+      },
+      {
+        "threshold": 0.3335,
+        "model": {
+          "type": "minecraft:model",
+          "model": "silly_doom_mod:item/argent_tube_level_2"
+        }
+      },
+      {
+        "threshold": 0.6665,
+        "model": {
+          "type": "minecraft:model",
+          "model": "silly_doom_mod:item/argent_tube_level_1"
+        }
+      },
+      {
+        "threshold": 0.9985,
+        "model": {
+          "type": "minecraft:model",
+          "model": "silly_doom_mod:item/argent_tube_level_0"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "silly_doom_mod:item/argent_tube_level_0"
+    }
+  }
+}

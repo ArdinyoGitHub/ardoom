@@ -1,0 +1,1066 @@
+{
+  "crucible_hit": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:crucible_hit",
+        "stream": false
+      }
+    ]
+  },
+  "crucible_opening": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:crucible_opening",
+        "stream": false
+      }
+    ]
+  },
+  "pistolsound": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:pistolsound",
+        "stream": false
+      }
+    ]
+  },
+  "shotgun": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:shotgun",
+        "stream": false
+      }
+    ]
+  },
+  "plasma": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:plasma",
+        "stream": false
+      }
+    ]
+  },
+  "sound4": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:sound4",
+        "stream": false
+      }
+    ]
+  },
+  "gausscannon": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:gausscannon",
+        "stream": false
+      }
+    ]
+  },
+  "ballista": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:ballista",
+        "stream": false
+      }
+    ]
+  },
+  "bfgsound": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:bfgsound",
+        "stream": false
+      }
+    ]
+  },
+  "rocket": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:rocket",
+        "stream": false
+      }
+    ]
+  },
+  "rocket2": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:rocket2",
+        "stream": false
+      }
+    ]
+  },
+  "meathook": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:meathook",
+        "stream": true
+      }
+    ]
+  },
+  "atdoomsgate": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:atdoomsgate",
+        "stream": true
+      }
+    ]
+  },
+  "atdoomsgate2": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:atdoomsgate2",
+        "stream": true
+      }
+    ]
+  },
+  "ripandtear": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:ripandtear",
+        "stream": true
+      }
+    ]
+  },
+  "bfgdivison": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:bfgdivison",
+        "stream": true
+      }
+    ]
+  },
+  "onlything": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:onlything",
+        "stream": true
+      }
+    ]
+  },
+  "psitol": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:psitol",
+        "stream": false
+      }
+    ]
+  },
+  "imphurt": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:imphurt",
+        "stream": false
+      }
+    ]
+  },
+  "impdeath": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:impdeath",
+        "stream": false
+      }
+    ]
+  },
+  "doom_loading_end": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:loading_end",
+        "stream": false
+      }
+    ]
+  },
+  "doom_e1m1": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:e1m1",
+        "stream": true
+      }
+    ]
+  },
+  "doom_netherambient_geoffplaysguitar": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:netherambient_geoffplaysguitar",
+        "stream": true
+      }
+    ]
+  },
+  "doom_chaingun_fire": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:chaingun_fire",
+        "stream": false
+      }
+    ]
+  },
+  "doom_heavy_cannon": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:heavy_cannon",
+        "stream": false
+      }
+    ]
+  },
+  "doom_unmakyr_fire": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:unmakyr_fire",
+        "stream": false
+      }
+    ]
+  },
+  "doom_chainsaw_attacking": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:chainsaw_attacking",
+        "stream": false
+      }
+    ]
+  },
+  "doom_chainsaw_idle": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:chainsaw_idle",
+        "stream": false
+      }
+    ]
+  },
+  "doom_icon_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:icon_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_icon_hurt": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:icon_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "doom_icon_ambient": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:icon_ambient",
+        "stream": false
+      }
+    ]
+  },
+  "doom_arachnotron_idle": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:arachnotron_idle",
+        "stream": false
+      }
+    ]
+  },
+  "doom_arachnotron_hurt": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:arachnotron_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "doom_arachnotron_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:arachnotron_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_shotgun_fire": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:shotgun_fire",
+        "stream": false
+      }
+    ]
+  },
+  "doom_super_shotgun_fire": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:super_shotgun_fire",
+        "stream": false
+      }
+    ]
+  },
+  "doom_pistol_fire": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:pistol_fire",
+        "stream": false
+      }
+    ]
+  },
+  "doom_hellknight_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:hellknight_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_hellknight_hurt": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:hellknight_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "doom_hellknight_say": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:hellknight_say",
+        "stream": false
+      }
+    ]
+  },
+  "doom_pain_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:pain_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_pain_hurt": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:pain_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "doom_pain_say": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:pain_say",
+        "stream": false
+      }
+    ]
+  },
+  "doom_arch_vile_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:arch_vile_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_arch_vile_hit": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:arch_vile_hit",
+        "stream": false
+      }
+    ]
+  },
+  "doom_arch_vile_idle": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:arch_vile_idle",
+        "stream": false
+      }
+    ]
+  },
+  "doom_arch_vile_portal": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:arch_vile_portal",
+        "stream": false
+      }
+    ]
+  },
+  "doom_arch_vile_scream": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:arch_vile_scream",
+        "stream": false
+      }
+    ]
+  },
+  "doom_arch_vile_stare": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:arch_vile_stare",
+        "stream": false
+      }
+    ]
+  },
+  "doom_baron_angry": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:baron_angry",
+        "stream": false
+      }
+    ]
+  },
+  "doom_baron_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:baron_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_baron_hurt": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:baron_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "doom_baron_say": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:baron_say",
+        "stream": false
+      }
+    ]
+  },
+  "doom_revenant_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:revenant_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_revenant_hurt": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:revenant_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "doom_revenant_say": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:revenant_say",
+        "stream": false
+      }
+    ]
+  },
+  "doom_revenant_attack": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:revenant_attack",
+        "stream": false
+      }
+    ]
+  },
+  "doom_revenant_doot": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:revenant_doot",
+        "stream": false
+      }
+    ]
+  },
+  "doom_cacodemon_affectionate_scream": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:cacodemon_affectionate_scream",
+        "stream": false
+      }
+    ]
+  },
+  "doom_cacodemon_charge": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:cacodemon_charge",
+        "stream": false
+      }
+    ]
+  },
+  "doom_cacodemon_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:cacodemon_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_cacodemon_fireball": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:cacodemon_fireball",
+        "stream": false
+      }
+    ]
+  },
+  "doom_cacodemon_moan": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:cacodemon_moan",
+        "stream": false
+      }
+    ]
+  },
+  "doom_cacodemon_scream": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:cacodemon_scream",
+        "stream": false
+      }
+    ]
+  },
+  "doom_cacodemon_hit": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:cacodemon_hit",
+        "stream": false
+      }
+    ]
+  },
+  "doom_cyberdemon_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:cyberdemon_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_cyberdemon_hit": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:cyberdemon_hit",
+        "stream": false
+      }
+    ]
+  },
+  "doom_cyberdemon_throw": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:cyberdemon_throw",
+        "stream": false
+      }
+    ]
+  },
+  "doom_cyberdemon_walk": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:cyberdemon_walk",
+        "stream": false
+      }
+    ]
+  },
+  "doom_lost_soul_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:lost_soul_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_lost_soul_say": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:lost_soul_say",
+        "stream": false
+      }
+    ]
+  },
+  "doom_pinky_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:pinky_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_pinky_hurt": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:pinky_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "doom_pinky_idle": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:pinky_idle",
+        "stream": false
+      }
+    ]
+  },
+  "doom_pinky_step": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:pinky_step",
+        "stream": false
+      }
+    ]
+  },
+  "doom_pinky_yell": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:pinky_yell",
+        "stream": false
+      }
+    ]
+  },
+  "doom_spiderdemon_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:spiderdemon_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_spiderdemon_say": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:spiderdemon_say",
+        "stream": false
+      }
+    ]
+  },
+  "doom_spiderdemon_step": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:spiderdemon_step",
+        "stream": false
+      }
+    ]
+  },
+  "doom_zombieman_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:zombieman_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_zombieman_hurt": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:zombieman_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "doom_zombieman_idle": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:zombieman_idle",
+        "stream": false
+      }
+    ]
+  },
+  "doom_imp_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:imp_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_imp_hurt": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:imp_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "doom_imp_ambient": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:imp_ambient",
+        "stream": false
+      }
+    ]
+  },
+  "doom_imp_step": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:imp_step",
+        "stream": false
+      }
+    ]
+  },
+  "doom_mancubus_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:mancubus_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_mancubus_hit": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:mancubus_hit",
+        "stream": false
+      }
+    ]
+  },
+  "doom_mancubus_say": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:mancubus_say",
+        "stream": false
+      }
+    ]
+  },
+  "doom_mancubus_walk": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:mancubus_walk",
+        "stream": false
+      }
+    ]
+  },
+  "doom_shoot1": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:shoot1",
+        "stream": false
+      }
+    ]
+  },
+  "doom_quick1_1": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:quick1_1",
+        "stream": false
+      }
+    ]
+  },
+  "doom_bfg_hit": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:bfg_hit",
+        "stream": false
+      }
+    ]
+  },
+  "doom_bfg_firing": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:bfg_firing",
+        "stream": false
+      }
+    ]
+  },
+  "doom_plasmahit": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:plasmahit",
+        "stream": false
+      }
+    ]
+  },
+  "doom_plasmafire": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:plasmafire",
+        "stream": false
+      }
+    ]
+  },
+  "doom_rockethit": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:rockethit",
+        "stream": false
+      }
+    ]
+  },
+  "doom_rocketfire": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:rocketfire",
+        "stream": false
+      }
+    ]
+  },
+  "doom_gargolye_idle": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:gargolye_idle",
+        "stream": false
+      }
+    ]
+  },
+  "doom_gargolye_hit": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:gargolye_hit",
+        "stream": false
+      }
+    ]
+  },
+  "doom_gargolye_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:gargolye_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_psoldier_idle": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:psoldier_idle",
+        "stream": false
+      }
+    ]
+  },
+  "doom_psoldier_hit": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:psoldier_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "doom_psoldier_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:psoldier_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_mecha_idle": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:mecha_idle",
+        "stream": false
+      }
+    ]
+  },
+  "doom_mecha_hit": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:mecha_hit",
+        "stream": false
+      }
+    ]
+  },
+  "doom_mecha_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:mecha_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_ballista_firing": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:ballista_firing",
+        "stream": false
+      }
+    ]
+  },
+  "doom_whiplash_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:whiplash_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_whiplash_hurt": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:whiplash_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "doom_whiplash_ambient": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:whiplash_ambient",
+        "stream": false
+      }
+    ]
+  },
+  "doom_doomhunter_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:doomhunter_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_doomhunter_hurt": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:doomhunter_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "doom_doomhunter_ambient": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:doomhunter_ambient",
+        "stream": false
+      }
+    ]
+  },
+  "doom_maykr_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:maykr_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_maykr_hurt": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:maykr_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "doom_maykr_ambient": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:maykr_ambient",
+        "stream": false
+      }
+    ]
+  },
+  "doom_shotgunreload": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:shotgunreload",
+        "stream": false
+      }
+    ]
+  },
+  "doom_clipreload": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:clipreload",
+        "stream": false
+      }
+    ]
+  },
+  "doom_mother_ambient": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:mother_ambient",
+        "stream": false
+      }
+    ]
+  },
+  "doom_mother_attack": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:mother_attack",
+        "stream": false
+      }
+    ]
+  },
+  "doom_mother_death": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:mother_death",
+        "stream": false
+      }
+    ]
+  },
+  "doom_mother_pain": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:mother_pain",
+        "stream": false
+      }
+    ]
+  },
+  "doom_emptyclip": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:emptyclip",
+        "stream": false
+      }
+    ]
+  },
+  "doom_grenadeabouttoexplode": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:grenadeabouttoexplode",
+        "stream": false
+      }
+    ]
+  },
+  "doom_doomhunter_phasechange": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:doomhunter_phasechange",
+        "stream": false
+      }
+    ]
+  },
+  "crucible_left": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:crucible_left",
+        "stream": false
+      }
+    ]
+  },
+  "crucible_right": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:crucible_right",
+        "stream": false
+      }
+    ]
+  },
+  "crucible_stab": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:crucible_stab",
+        "stream": false
+      }
+    ]
+  },
+  "crucible_hammer": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:crucible_hammer",
+        "stream": false
+      }
+    ]
+  },
+  "crucible_axe_right": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:crucible_axe_right",
+        "stream": false
+      }
+    ]
+  },
+  "crucible_axe_left": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:crucible_axe_left",
+        "stream": false
+      }
+    ]
+  },
+  "doom_microwave": {
+    "sounds": [
+      {
+        "name": "silly_doom_mod:microwave",
+        "stream": false
+      }
+    ]
+  }
+}

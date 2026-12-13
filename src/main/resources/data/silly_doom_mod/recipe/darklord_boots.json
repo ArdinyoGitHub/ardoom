@@ -1,0 +1,16 @@
+{
+  "type": "silly_doom_mod:gun_table",
+  "result": {
+    "id": "silly_doom_mod:darklord_boots"
+  },
+  "ingredients": [
+    {
+      "ingredient": "silly_doom_mod:doom_boots",
+      "count": 1
+    },
+    {
+      "ingredient": "silly_doom_mod:argent_plate",
+      "count": 15
+    }
+  ]
+}

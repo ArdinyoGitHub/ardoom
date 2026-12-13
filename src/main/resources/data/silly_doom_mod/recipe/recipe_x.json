@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab ",
+    "bab",
+    " ba"
+  ],
+  "key": {
+    "a": "minecraft:iron_ingot",
+    "b": "minecraft:iron_chain"
+  },
+  "result": {
+    "id": "silly_doom_mod:doom_blade",
+    "count": 1
+  }
+}

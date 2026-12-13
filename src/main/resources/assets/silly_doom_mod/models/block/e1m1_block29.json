@@ -1,0 +1,8 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "bottom": "silly_doom_mod:block/e1m1_ceiling",
+    "top": "silly_doom_mod:block/e1m1_green_wall",
+    "side": "silly_doom_mod:block/e1m1_green_wall"
+  }
+}

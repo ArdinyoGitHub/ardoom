@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "b b",
+    " b "
+  ],
+  "key": {
+    "a": "minecraft:iron_ingot",
+    "b": "minecraft:glass"
+  },
+  "result": {
+    "id": "silly_doom_mod:argent_tube",
+    "count": 1
+  }
+}

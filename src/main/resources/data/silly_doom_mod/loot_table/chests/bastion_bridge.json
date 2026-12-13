@@ -1,0 +1,40 @@
+{
+  "pools": [
+    {
+      "name": "main",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "silly_doom_mod:inmortalsphere"
+        },
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "silly_doom_mod:invisiblesphere"
+        },
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "silly_doom_mod:megasphere"
+        },
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "silly_doom_mod:powersphere"
+        },
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "silly_doom_mod:soulcube"
+        },
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "silly_doom_mod:daisy"
+        }
+      ]
+    }
+  ]
+}

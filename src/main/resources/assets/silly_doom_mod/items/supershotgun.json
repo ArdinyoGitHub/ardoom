@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "silly_doom_mod:nocenter",
+    "on_true": {
+      "type": "minecraft:special",
+      "base": "silly_doom_mod:item/supershotgun_nocenter",
+      "model": {
+        "type": "azurelib:azurelib"
+      }
+    },
+    "on_false": {
+      "type": "minecraft:special",
+      "base": "silly_doom_mod:item/supershotgun",
+      "model": {
+        "type": "azurelib:azurelib"
+      }
+    }
+  }
+}

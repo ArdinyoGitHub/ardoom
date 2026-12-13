@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#silly_doom_mod:preator_fragment_biomes",
+  "features": "silly_doom_mod:preator_fragment_ore",
+  "step": "underground_decoration"
+}

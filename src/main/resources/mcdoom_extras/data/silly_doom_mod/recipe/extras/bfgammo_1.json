@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "s",
+    "a",
+    "s"
+  ],
+  "key": {
+    "s": "minecraft:slime_ball",
+    "a": "silly_doom_mod:argent_energy"
+  },
+  "result": {
+    "id": "silly_doom_mod:bfgammo_1",
+    "count": 8
+  }
+}

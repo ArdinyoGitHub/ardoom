@@ -1,0 +1,20 @@
+{
+  "type": "silly_doom_mod:gun_table",
+  "result": {
+    "id": "silly_doom_mod:cruciblesword_closed"
+  },
+  "ingredients": [
+    {
+      "ingredient": "silly_doom_mod:argent_energy",
+      "count": 10
+    },
+    {
+      "ingredient": "minecraft:ghast_tear",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:nether_brick",
+      "count": 1
+    }
+  ]
+}

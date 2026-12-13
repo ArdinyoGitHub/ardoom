@@ -1,0 +1,29 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:SuitParts",
+      "CUSTOM:SuitParts",
+      "CUSTOM:ReinforcedGlass",
+      "CUSTOM:SuitParts",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:ClassicDoomMarineArmor.helmet",
+    "name": "recipe_18",
+    "namespace": "mod"
+  }
+}

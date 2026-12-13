@@ -1,0 +1,6 @@
+{
+  "parent": "silly_doom_mod:block/e1m1_block23",
+  "textures": {
+    "particle": "silly_doom_mod:block/stargr1_top"
+  }
+}

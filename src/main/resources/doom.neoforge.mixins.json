@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "mod.azure.doom.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "PlayerEntityMixin",
+    "VillagerMixin",
+    "LivingEntityMixin",
+    "CrucibleNoBreakMixin",
+    "CrucibleNoMendingMixin",
+    "SentinelHammerItemMixin",
+    "SentinelHammerStackMixin"
+  ],
+  "client": [
+    "HeldItemRendererMixin"
+  ]
+}

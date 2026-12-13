@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "b b",
+    "a a"
+  ],
+  "key": {
+    "a": "silly_doom_mod:suit_parts",
+    "b": "minecraft:leather"
+  },
+  "result": {
+    "id": "silly_doom_mod:classic_doom_marine_armor_leggings",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+// Hand-added (MCreator wipes mcreator.gradle on every build, so this lives in its own file).
+// TerraBlender: Doom Hell biome in the Nether, see
+// src/main/java/net/ardao/sillydoommod/worldgen/DoomHellNetherRegion.java
+repositories {
+    maven {
+        name = 'Forge / Glitchfiend'
+        url = 'https://maven.minecraftforge.net/'
+        content { includeGroup 'com.github.glitchfiend' }
+    }
+}
+
+dependencies {
+    implementation "com.github.glitchfiend:TerraBlender-neoforge:26.3-26.3.0.0.9"
+}

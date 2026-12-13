@@ -1,0 +1,16 @@
+{
+  "result": {
+    "id": "silly_doom_mod:bfg_cell"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "m$m",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:iron_ingot",
+    "$": "silly_doom_mod:argent_energy",
+    "m": "minecraft:gold_ingot"
+  }
+}

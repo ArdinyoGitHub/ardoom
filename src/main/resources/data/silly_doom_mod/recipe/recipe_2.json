@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    " a ",
+    " a "
+  ],
+  "key": {
+    "a": "silly_doom_mod:obsidianshard",
+    "b": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "id": "silly_doom_mod:cruciblehandle",
+    "count": 1
+  }
+}

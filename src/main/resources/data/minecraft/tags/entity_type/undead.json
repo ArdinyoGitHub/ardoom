@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "silly_doom_mod:zombie",
+    "silly_doom_mod:marauder",
+    "silly_doom_mod:imp",
+    "silly_doom_mod:baron_of_hell",
+    "silly_doom_mod:soldier",
+    "silly_doom_mod:mecha_zombie",
+    "silly_doom_mod:hell_knight"
+  ]
+}

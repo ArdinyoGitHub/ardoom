@@ -1,0 +1,9 @@
+{
+  "type": "silly_doom_mod:mobspawns",
+  "biomes": "#minecraft:is_nether",
+  "spawn": {
+    "type": "silly_doom_mod:doom_imp",
+    "weight": 15,
+    "count": 1
+  }
+}

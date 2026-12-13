@@ -1,0 +1,104 @@
+{
+  "_fv": 92,
+  "_type": "armor",
+  "definition": {
+    "enableHelmet": true,
+    "textureHelmet": "midnight_armor_helmet",
+    "enableBody": true,
+    "textureBody": "midnight_armor_chestplate",
+    "enableLeggings": true,
+    "textureLeggings": "midnight_armor_leggings",
+    "enableBoots": true,
+    "textureBoots": "midnight_armor_boots",
+    "creativeTabs": [
+      "CUSTOM:Lqdm"
+    ],
+    "armorTextureFile": "midnight_armor",
+    "helmetName": "Midnight Helmet",
+    "bodyName": "Midnight Body",
+    "leggingsName": "Midnight Leggings",
+    "bootsName": "Midnight Boots",
+    "helmetSpecialInformation": {
+      "fixedValue": []
+    },
+    "bodySpecialInformation": {
+      "fixedValue": []
+    },
+    "leggingsSpecialInformation": {
+      "fixedValue": []
+    },
+    "bootsSpecialInformation": {
+      "fixedValue": []
+    },
+    "helmetModelName": "Default",
+    "helmetModelPart": "Helmet",
+    "helmetModelTexture": "From armor",
+    "bodyModelName": "Default",
+    "bodyModelPart": "Body",
+    "armsModelPartL": "Arms L",
+    "armsModelPartR": "Arms R",
+    "bodyModelTexture": "From armor",
+    "leggingsModelName": "Default",
+    "leggingsModelPartL": "Leggings L",
+    "leggingsModelPartR": "Leggings R",
+    "leggingsModelTexture": "From armor",
+    "bootsModelName": "Default",
+    "bootsModelPartL": "Boots L",
+    "bootsModelPartR": "Boots R",
+    "bootsModelTexture": "From armor",
+    "helmetItemRenderType": 0,
+    "helmetItemCustomModelName": "Normal",
+    "bodyItemRenderType": 0,
+    "bodyItemCustomModelName": "Normal",
+    "leggingsItemRenderType": 0,
+    "leggingsItemCustomModelName": "Normal",
+    "bootsItemRenderType": 0,
+    "bootsItemCustomModelName": "Normal",
+    "helmetTranslucency": false,
+    "bodyTranslucency": false,
+    "leggingsTranslucency": false,
+    "bootsTranslucency": false,
+    "helmetImmuneToFire": true,
+    "bodyImmuneToFire": true,
+    "leggingsImmuneToFire": true,
+    "bootsImmuneToFire": true,
+    "helmetGlowCondition": {
+      "fixedValue": false
+    },
+    "bodyGlowCondition": {
+      "fixedValue": false
+    },
+    "leggingsGlowCondition": {
+      "fixedValue": false
+    },
+    "bootsGlowCondition": {
+      "fixedValue": false
+    },
+    "helmetPiglinNeutral": {
+      "fixedValue": false
+    },
+    "bodyPiglinNeutral": {
+      "fixedValue": false
+    },
+    "leggingsPiglinNeutral": {
+      "fixedValue": false
+    },
+    "bootsPiglinNeutral": {
+      "fixedValue": false
+    },
+    "maxDamage": 25,
+    "damageValueHelmet": 20,
+    "damageValueBody": 40,
+    "damageValueLeggings": 32,
+    "damageValueBoots": 12,
+    "enchantability": 9,
+    "toughness": 5.0,
+    "knockbackResistance": 0.0,
+    "equipSound": "item.armor.equip_netherite",
+    "repairItems": [
+      "CUSTOM:SuitParts"
+    ],
+    "rarity": "COMMON",
+    "attributeModifiers": []
+  }
+}

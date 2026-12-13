@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aab",
+    "acd"
+  ],
+  "key": {
+    "a": "silly_doom_mod:crucibleshard",
+    "b": "minecraft:blaze_rod",
+    "c": "silly_doom_mod:cruciblehandle",
+    "d": "silly_doom_mod:argent_tube_full"
+  },
+  "result": {
+    "id": "silly_doom_mod:crucibleaxe",
+    "count": 1
+  }
+}

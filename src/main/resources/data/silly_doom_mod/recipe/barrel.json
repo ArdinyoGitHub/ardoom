@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OCO",
+    "OEO",
+    "OOO"
+  ],
+  "key": {
+    "O": "minecraft:iron_block",
+    "E": "minecraft:tnt",
+    "C": "minecraft:green_dye"
+  },
+  "result": {
+    "id": "silly_doom_mod:barrel"
+  }
+}

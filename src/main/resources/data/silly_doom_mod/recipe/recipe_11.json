@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab ",
+    "bab",
+    "cbd"
+  ],
+  "key": {
+    "a": "minecraft:iron_ingot",
+    "b": "minecraft:iron_chain",
+    "c": "minecraft:redstone_torch",
+    "d": "minecraft:gold_block"
+  },
+  "result": {
+    "id": "silly_doom_mod:chainsaw",
+    "count": 1
+  }
+}

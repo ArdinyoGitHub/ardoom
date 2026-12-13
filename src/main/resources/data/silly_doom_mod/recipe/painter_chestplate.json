@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "silly_doom_mod:painter_doom_chestplate"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "@",
+    "#"
+  ],
+  "key": {
+    "#": "minecraft:brown_dye",
+    "@": "silly_doom_mod:doom_chestplate"
+  }
+}

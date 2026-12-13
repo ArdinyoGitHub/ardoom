@@ -1,0 +1,11 @@
+{
+  "wants": {
+    "id": "silly_doom_mod:crucibleshard"
+  },
+  "gives": {
+    "id": "silly_doom_mod:lfd"
+  },
+  "max_uses": 10,
+  "xp": 5,
+  "reputation_discount": 0.05
+}

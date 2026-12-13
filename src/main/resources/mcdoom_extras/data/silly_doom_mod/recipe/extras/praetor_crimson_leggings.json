@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "silly_doom_mod:argent_energy",
+  "base": "silly_doom_mod:praetor_doom_leggings",
+  "addition": "silly_doom_mod:argent_plate",
+  "result": {
+    "id": "silly_doom_mod:praetor_crimson_leggings",
+    "count": 1
+  }
+}

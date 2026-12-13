@@ -1,0 +1,29 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "Blocks.TINTED_GLASS",
+      "Blocks.TINTED_GLASS",
+      "Blocks.TINTED_GLASS",
+      "Blocks.TINTED_GLASS",
+      "Blocks.TINTED_GLASS",
+      "Blocks.TINTED_GLASS",
+      "Blocks.TINTED_GLASS",
+      "Blocks.TINTED_GLASS",
+      "Blocks.TINTED_GLASS"
+    ],
+    "recipeReturnStack": "CUSTOM:ReinforcedGlass",
+    "name": "recipe_17",
+    "namespace": "mod"
+  }
+}

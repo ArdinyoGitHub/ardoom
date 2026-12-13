@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "silly_doom_mod:bronze_doom_leggings"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "@",
+    "#"
+  ],
+  "key": {
+    "#": "minecraft:orange_dye",
+    "@": "silly_doom_mod:doom_leggings"
+  }
+}

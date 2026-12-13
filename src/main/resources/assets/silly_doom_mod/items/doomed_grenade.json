@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "silly_doom_mod:item/doomed_grenade",
+    "model": {
+      "type": "azurelib:azurelib"
+    }
+  }
+}

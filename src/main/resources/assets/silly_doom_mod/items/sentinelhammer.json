@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "silly_doom_mod:item/sentinelhammer",
+    "model": {
+      "type": "azurelib:azurelib"
+    }
+  }
+}

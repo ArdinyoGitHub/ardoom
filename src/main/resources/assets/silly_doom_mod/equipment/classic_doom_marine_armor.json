@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "silly_doom_mod:classic_doom_marine_armor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "silly_doom_mod:classic_doom_marine_armor"
+      }
+    ]
+  }
+}

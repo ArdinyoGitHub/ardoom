@@ -1,0 +1,38 @@
+{
+  "_fv": 92,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Sword",
+    "renderType": 0,
+    "blockingRenderType": 0,
+    "texture": "crucibleblade",
+    "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
+    "name": "Crucible Blade",
+    "rarity": "COMMON",
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "creativeTabs": [
+      "CUSTOM:Lqdm"
+    ],
+    "efficiency": 10.0,
+    "attackSpeed": 3.3,
+    "enchantability": 20,
+    "damageVsEntity": 152.0,
+    "usageCount": 26,
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "repairItems": [
+      "Items.LAVA_BUCKET",
+      "Blocks.OBSIDIAN"
+    ],
+    "immuneToFire": true,
+    "blockDropsTier": "NETHERITE",
+    "blocksAffected": [],
+    "attributeModifiers": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false
+  }
+}

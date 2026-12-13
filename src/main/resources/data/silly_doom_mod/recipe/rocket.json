@@ -1,0 +1,16 @@
+{
+  "result": {
+    "id": "silly_doom_mod:rocket"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    " $ ",
+    "#m#"
+  ],
+  "key": {
+    "#": "minecraft:iron_ingot",
+    "$": "silly_doom_mod:argent_energy",
+    "m": "minecraft:tnt"
+  }
+}

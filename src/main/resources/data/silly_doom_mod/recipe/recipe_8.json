@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc"
+  ],
+  "key": {
+    "a": "silly_doom_mod:crucibleshard",
+    "b": "silly_doom_mod:crucibleminimum",
+    "c": "silly_doom_mod:argent_tube_full"
+  },
+  "result": {
+    "id": "silly_doom_mod:cruciblemini",
+    "count": 1
+  }
+}

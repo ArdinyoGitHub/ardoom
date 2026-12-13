@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "silly_doom_mod:argent_energy",
+  "base": "silly_doom_mod:argent_energy",
+  "addition": "minecraft:netherite_scrap",
+  "result": {
+    "id": "silly_doom_mod:argent_plate",
+    "count": 2
+  }
+}

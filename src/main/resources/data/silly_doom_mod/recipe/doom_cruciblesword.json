@@ -1,0 +1,28 @@
+{
+  "type": "silly_doom_mod:gun_table",
+  "result": {
+    "id": "silly_doom_mod:doom_cruciblesword"
+  },
+  "ingredients": [
+    {
+      "ingredient": "silly_doom_mod:argent_energy",
+      "count": 64
+    },
+    {
+      "ingredient": "minecraft:ghast_tear",
+      "count": 3
+    },
+    {
+      "ingredient": "minecraft:nether_star",
+      "count": 3
+    },
+    {
+      "ingredient": "silly_doom_mod:cruciblesword_closed",
+      "count": 1
+    },
+    {
+      "ingredient": "silly_doom_mod:argent_tube_full",
+      "count": 1
+    }
+  ]
+}

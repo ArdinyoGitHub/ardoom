@@ -1,0 +1,17 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "silly_doom_mod:broken",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "silly_doom_mod:item/chainsaw64_stalled"
+    },
+    "on_false": {
+      "type": "minecraft:special",
+      "base": "silly_doom_mod:item/chainsaw64",
+      "model": {
+        "type": "azurelib:azurelib"
+      }
+    }
+  }
+}

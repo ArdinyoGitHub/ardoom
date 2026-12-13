@@ -1,0 +1,29 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:Obsidianshard",
+      "CUSTOM:Obsidianshard",
+      "CUSTOM:Obsidianshard",
+      "CUSTOM:Crucibleshard",
+      "CUSTOM:Obsidianshard",
+      "CUSTOM:Crucibleshard",
+      "CUSTOM:ArgentTubeFull",
+      "CUSTOM:Cruciblehandle",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:Cruciblepickaxe",
+    "name": "recipe_6",
+    "namespace": "mod"
+  }
+}

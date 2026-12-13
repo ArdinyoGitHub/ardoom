@@ -1,0 +1,15 @@
+{
+  "result": {
+    "id": "silly_doom_mod:doom_leggings"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#$#",
+    "#$#"
+  ],
+  "key": {
+    "#": "silly_doom_mod:argent_plate",
+    "$": "silly_doom_mod:argent_energy"
+  }
+}

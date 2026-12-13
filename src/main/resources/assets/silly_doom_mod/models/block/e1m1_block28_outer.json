@@ -1,0 +1,9 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "particle": "silly_doom_mod:block/e1m1_wall",
+    "bottom": "silly_doom_mod:block/e1m1_blue_floor",
+    "top": "silly_doom_mod:block/e1m1_brown_wall",
+    "side": "silly_doom_mod:block/e1m1_brown_wall"
+  }
+}

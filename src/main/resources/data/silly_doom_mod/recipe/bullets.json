@@ -1,0 +1,15 @@
+{
+  "result": {
+    "id": "silly_doom_mod:bullets"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    " $ ",
+    "   "
+  ],
+  "key": {
+    "#": "minecraft:iron_ingot",
+    "$": "minecraft:gunpowder"
+  }
+}

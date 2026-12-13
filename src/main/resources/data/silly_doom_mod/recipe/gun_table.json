@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "CEC",
+    "OOO"
+  ],
+  "key": {
+    "O": "minecraft:iron_block",
+    "E": "minecraft:anvil",
+    "C": "minecraft:comparator"
+  },
+  "result": {
+    "id": "silly_doom_mod:gun_table"
+  }
+}

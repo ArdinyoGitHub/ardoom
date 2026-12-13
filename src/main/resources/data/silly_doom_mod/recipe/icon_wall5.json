@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "silly_doom_mod:icon_wall5"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "$$$",
+    "$$$"
+  ],
+  "key": {
+    "$": "silly_doom_mod:argent_block"
+  }
+}

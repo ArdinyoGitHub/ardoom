@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "silly_doom_mod:demonic_doom_leggings"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "@",
+    "#"
+  ],
+  "key": {
+    "#": "minecraft:nether_wart",
+    "@": "silly_doom_mod:doom_leggings"
+  }
+}

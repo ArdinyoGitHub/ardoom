@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    " a ",
+    " a "
+  ],
+  "key": {
+    "a": "silly_doom_mod:suit_parts"
+  },
+  "result": {
+    "id": "silly_doom_mod:slayer_tech_guitar",
+    "count": 1
+  }
+}

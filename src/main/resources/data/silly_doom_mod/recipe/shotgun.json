@@ -1,0 +1,20 @@
+{
+  "type": "silly_doom_mod:gun_table",
+  "result": {
+    "id": "silly_doom_mod:shotgun"
+  },
+  "ingredients": [
+    {
+      "ingredient": "silly_doom_mod:argent_energy",
+      "count": 6
+    },
+    {
+      "ingredient": "minecraft:iron_ingot",
+      "count": 8
+    },
+    {
+      "ingredient": "minecraft:gunpowder",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "silly_doom_mod:mobspawns",
+  "biomes": "#silly_doom_mod:makyr_biomes",
+  "spawn": {
+    "type": "silly_doom_mod:blood_maykr",
+    "weight": 15,
+    "count": 1
+  }
+}

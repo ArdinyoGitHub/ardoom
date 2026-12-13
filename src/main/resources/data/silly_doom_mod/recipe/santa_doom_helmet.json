@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "silly_doom_mod:santa_helmet"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "@",
+    "#"
+  ],
+  "key": {
+    "#": "minecraft:snowball",
+    "@": "silly_doom_mod:doom_boots"
+  }
+}

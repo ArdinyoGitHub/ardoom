@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "silly_doom_mod:doom_armor_helmet",
+    "silly_doom_mod:classic_doom_marine_armor_helmet",
+    "silly_doom_mod:praetor_crimson_helmet",
+    "silly_doom_mod:midnight_armor_helmet"
+  ]
+}

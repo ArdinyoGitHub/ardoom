@@ -1,0 +1,15 @@
+{
+  "result": {
+    "id": "silly_doom_mod:argent_sword"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " $ ",
+    " $ ",
+    " I "
+  ],
+  "key": {
+    "I": "minecraft:stick",
+    "$": "silly_doom_mod:argent_plate"
+  }
+}

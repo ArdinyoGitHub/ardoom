@@ -1,0 +1,15 @@
+{
+  "result": {
+    "id": "silly_doom_mod:argent_lamp_block"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " $ ",
+    "$C$",
+    " $ "
+  ],
+  "key": {
+    "$": "minecraft:iron_bars",
+    "C": "silly_doom_mod:argent_block"
+  }
+}

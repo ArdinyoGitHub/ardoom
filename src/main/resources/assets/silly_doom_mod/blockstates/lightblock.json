@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "level=0": {
+      "model": "silly_doom_mod:block/lightblock"
+    },
+    "level=1": {
+      "model": "silly_doom_mod:block/lightblock"
+    },
+    "level=2": {
+      "model": "silly_doom_mod:block/lightblock"
+    },
+    "level=3": {
+      "model": "silly_doom_mod:block/lightblock"
+    },
+    "level=4": {
+      "model": "silly_doom_mod:block/lightblock"
+    },
+    "level=5": {
+      "model": "silly_doom_mod:block/lightblock"
+    },
+    "level=6": {
+      "model": "silly_doom_mod:block/lightblock"
+    },
+    "level=7": {
+      "model": "silly_doom_mod:block/lightblock"
+    },
+    "level=8": {
+      "model": "silly_doom_mod:block/lightblock"
+    },
+    "level=9": {
+      "model": "silly_doom_mod:block/lightblock"
+    },
+    "level=10": {
+      "model": "silly_doom_mod:block/lightblock"
+    },
+    "level=11": {
+      "model": "silly_doom_mod:block/lightblock"
+    },
+    "level=12": {
+      "model": "silly_doom_mod:block/lightblock"
+    },
+    "level=13": {
+      "model": "silly_doom_mod:block/lightblock"
+    },
+    "level=14": {
+      "model": "silly_doom_mod:block/lightblock"
+    },
+    "level=15": {
+      "model": "silly_doom_mod:block/lightblock"
+    }
+  }
+}

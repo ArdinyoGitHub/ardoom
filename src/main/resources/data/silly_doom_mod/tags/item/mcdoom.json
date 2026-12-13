@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "silly_doom_mod:doom_chainsaw",
+    "silly_doom_mod:chainsaw64",
+    "silly_doom_mod:chainsaweternal",
+    "silly_doom_mod:doom_pistol",
+    "silly_doom_mod:heavycannon",
+    "silly_doom_mod:chaingun",
+    "silly_doom_mod:shotgun",
+    "silly_doom_mod:doomed_shotgun",
+    "silly_doom_mod:supershotgun",
+    "silly_doom_mod:doomed_plasma_rifle",
+    "silly_doom_mod:plasmagun",
+    "silly_doom_mod:rocketlauncher",
+    "silly_doom_mod:doomed_gauss",
+    "silly_doom_mod:doom_ballista",
+    "silly_doom_mod:unmaker",
+    "silly_doom_mod:unmaykr",
+    "silly_doom_mod:bfg9000",
+    "silly_doom_mod:bfg_eternal",
+    "silly_doom_mod:argent_sword",
+    "silly_doom_mod:cruciblesword_closed",
+    "silly_doom_mod:doom_cruciblesword",
+    "silly_doom_mod:axe_marauder_closed",
+    "silly_doom_mod:axe_marauder_open",
+    "silly_doom_mod:darklordcrucible",
+    "silly_doom_mod:sentinelhammer",
+    "silly_doom_mod:doomed_grenade"
+  ]
+}

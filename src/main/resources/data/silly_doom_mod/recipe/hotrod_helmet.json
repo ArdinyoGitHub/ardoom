@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "silly_doom_mod:hotrod_helmet"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "@",
+    "#"
+  ],
+  "key": {
+    "#": "minecraft:blaze_powder",
+    "@": "silly_doom_mod:doom_helmet"
+  }
+}

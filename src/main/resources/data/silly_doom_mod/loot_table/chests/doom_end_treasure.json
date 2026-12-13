@@ -1,0 +1,89 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "min": 2.0,
+        "max": 6.0,
+        "type": "minecraft:uniform"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "min": 2,
+                "max": 7,
+                "type": "minecraft:uniform"
+              }
+            }
+          ],
+          "name": "minecraft:diamond"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 15,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "min": 2,
+                "max": 7,
+                "type": "minecraft:uniform"
+              }
+            }
+          ],
+          "name": "minecraft:gold_ingot"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 2,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "min": 2,
+                "max": 6,
+                "type": "minecraft:uniform"
+              }
+            }
+          ],
+          "name": "minecraft:emerald"
+        },
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "silly_doom_mod:inmortalsphere"
+        },
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "silly_doom_mod:invisiblesphere"
+        },
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "silly_doom_mod:megasphere"
+        },
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "silly_doom_mod:powersphere"
+        },
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "silly_doom_mod:soulcube"
+        },
+        {
+          "type": "item",
+          "weight": 1,
+          "name": "silly_doom_mod:daisy"
+        }
+      ]
+    }
+  ]
+}

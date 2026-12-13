@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "silly_doom_mod:suit_parts",
+    "silly_doom_mod:suit_parts",
+    "silly_doom_mod:suit_parts",
+    "silly_doom_mod:suit_parts"
+  ],
+  "result": {
+    "id": "silly_doom_mod:doom_armor_boots",
+    "count": 1
+  }
+}

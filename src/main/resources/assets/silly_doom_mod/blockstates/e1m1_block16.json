@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "silly_doom_mod:block/e1m1_block16",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "silly_doom_mod:block/e1m1_block16",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "silly_doom_mod:block/e1m1_block16",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "silly_doom_mod:block/e1m1_block16"
+    }
+  }
+}

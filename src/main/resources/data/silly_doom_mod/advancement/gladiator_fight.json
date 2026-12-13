@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "silly_doom_mod:doom_helmet"
+    },
+    "title": {
+      "translate": "doom.achievement.gladiator_fight"
+    },
+    "description": {
+      "translate": "doom.achievement.gladiator_fight.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "minecraft:nether/root",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "silly_doom_mod:gladiator_fight"
+            }
+          }
+        }
+      }
+    }
+  }
+}

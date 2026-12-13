@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "features": "silly_doom_mod:suitore",
+  "step": "underground_ores"
+}

@@ -1,0 +1,9 @@
+{
+  "type": "silly_doom_mod:mobspawns",
+  "biomes": "#minecraft:is_nether",
+  "spawn": {
+    "type": "silly_doom_mod:mancubus",
+    "weight": 4,
+    "count": 1
+  }
+}

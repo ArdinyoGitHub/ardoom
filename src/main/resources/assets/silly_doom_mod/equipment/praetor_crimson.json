@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "silly_doom_mod:praetor_crimson"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "silly_doom_mod:praetor_crimson"
+      }
+    ]
+  }
+}

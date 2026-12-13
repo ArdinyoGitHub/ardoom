@@ -1,0 +1,66 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="CC-BY-NC-4.0 (includes MCDoom by AzureDoom)"
+
+[[mods]]
+modId="silly_doom_mod"
+version="1.0.0"
+displayName="ARDOOM (MCDOOM)"
+displayURL="https://modrinth.com/mod/ardoom"
+bannerFile="silly_doom_mod:textures/ardoom.png"
+iconFile="silly_doom_mod:textures/gold_helmet.png"
+credits="Original MCDOOM made by Azuredoom. Mod made by Ardinyo"
+authors="Azuredoom, Ardinyo"
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+
+# Start of user code block custom mixins
+[[mixins]]
+config="doom.neoforge.mixins.json"
+# End of user code block custom mixins
+
+[[dependencies.silly_doom_mod]]
+modId="neoforge"
+type="required"
+versionRange="[26.3.0.99,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.silly_doom_mod]]
+modId="minecraft"
+type="required"
+versionRange="[26.3]"
+ordering="AFTER"
+side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+[[dependencies.silly_doom_mod]]
+modId="azurelib"
+type="required"
+versionRange="[4.0.14,)"
+ordering="BEFORE"
+side="BOTH"
+[[dependencies.silly_doom_mod]]
+modId="commonnetworking"
+type="required"
+versionRange="[1.0.23,)"
+ordering="BEFORE"
+side="BOTH"
+[[dependencies.silly_doom_mod]]
+modId="smartbrainlib"
+type="required"
+versionRange="[2.0.3,)"
+ordering="BEFORE"
+side="BOTH"
+[[dependencies.silly_doom_mod]]
+modId="terrablender"
+type="required"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+# End of user code block dependencies configuration

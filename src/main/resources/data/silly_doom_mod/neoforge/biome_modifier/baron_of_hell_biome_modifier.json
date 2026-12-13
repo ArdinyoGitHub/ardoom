@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "spawners": {
+    "type": "silly_doom_mod:baron_of_hell",
+    "weight": 20,
+    "count": 4
+  }
+}

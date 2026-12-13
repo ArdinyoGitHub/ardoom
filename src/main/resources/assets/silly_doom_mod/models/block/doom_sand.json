@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "silly_doom_mod:block/doom_sand"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "silly_doom_mod:motherdemon_spawn_egg"
+    },
+    "title": {
+      "translate": "doom.achievement.kill_motherdemon"
+    },
+    "description": {
+      "translate": "doom.achievement.kill_motherdemon.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "minecraft:nether/root",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "silly_doom_mod:motherdemon"
+          }
+        }
+      }
+    }
+  }
+}

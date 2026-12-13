@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "silly_doom_mod:doomicorn_doom_helmet"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "@",
+    "#"
+  ],
+  "key": {
+    "#": "minecraft:shulker_shell",
+    "@": "silly_doom_mod:doom_helmet"
+  }
+}

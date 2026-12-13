@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "silly_doom_mod:block/guitar_wall_mount" },
+    "facing=south": { "model": "silly_doom_mod:block/guitar_wall_mount" },
+    "facing=east": { "model": "silly_doom_mod:block/guitar_wall_mount" },
+    "facing=west": { "model": "silly_doom_mod:block/guitar_wall_mount" }
+  }
+}

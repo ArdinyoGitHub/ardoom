@@ -1,0 +1,15 @@
+{
+  "name": "silly_doom_mod:archmakyr",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "silly_doom_mod:archmaykr1",
+        "processors": "silly_doom_mod:randomize_stonebrick",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

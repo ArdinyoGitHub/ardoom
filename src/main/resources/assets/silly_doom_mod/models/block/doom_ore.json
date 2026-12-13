@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "silly_doom_mod:block/doom_ore_bottom",
+    "up": "silly_doom_mod:block/doom_ore",
+    "north": "silly_doom_mod:block/doom_ore",
+    "east": "silly_doom_mod:block/doom_ore",
+    "south": "silly_doom_mod:block/doom_ore",
+    "west": "silly_doom_mod:block/doom_ore",
+    "particle": "silly_doom_mod:block/doom_ore_bottom"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "silly_doom_mod:chests/guitars",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 188
+        },
+        {
+          "type": "minecraft:item",
+          "name": "silly_doom_mod:hell_guitar",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "silly_doom_mod:cultist_guitar",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "silly_doom_mod:slayer_tech_guitar",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "silly_doom_mod:ancient_sentinel_guitar",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "silly_doom_mod:maykr_guitar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "silly_doom_mod:crucible_guitar",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "wants": {
+    "id": "silly_doom_mod:crucibleshard",
+    "count": 2
+  },
+  "gives": {
+    "id": "silly_doom_mod:energy_cells",
+    "count": 64
+  },
+  "max_uses": 10,
+  "xp": 5,
+  "reputation_discount": 0.05
+}

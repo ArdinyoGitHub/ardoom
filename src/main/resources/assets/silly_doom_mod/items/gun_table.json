@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "silly_doom_mod:item/gun_table",
+    "model": {
+      "type": "azurelib:azurelib"
+    }
+  }
+}

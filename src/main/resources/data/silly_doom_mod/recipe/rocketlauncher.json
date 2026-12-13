@@ -1,0 +1,20 @@
+{
+  "type": "silly_doom_mod:gun_table",
+  "result": {
+    "id": "silly_doom_mod:rocketlauncher"
+  },
+  "ingredients": [
+    {
+      "ingredient": "silly_doom_mod:argent_energy",
+      "count": 15
+    },
+    {
+      "ingredient": "silly_doom_mod:argent_plate",
+      "count": 6
+    },
+    {
+      "ingredient": "minecraft:tnt",
+      "count": 2
+    }
+  ]
+}

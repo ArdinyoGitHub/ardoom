@@ -1,0 +1,16 @@
+{
+  "wants": {
+    "id": "silly_doom_mod:crucibleshard",
+    "count": 20
+  },
+  "gives": {
+    "id": "silly_doom_mod:plasmagun"
+  },
+  "max_uses": 1,
+  "xp": 5,
+  "reputation_discount": 0.05,
+  "additional_wants": {
+    "id": "silly_doom_mod:argent_plate",
+    "count": 6
+  }
+}

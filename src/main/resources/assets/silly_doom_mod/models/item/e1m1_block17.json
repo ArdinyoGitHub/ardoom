@@ -1,0 +1,6 @@
+{
+  "parent": "silly_doom_mod:block/e1m1_block17",
+  "textures": {
+    "particle": "silly_doom_mod:block/startan1_btm"
+  }
+}

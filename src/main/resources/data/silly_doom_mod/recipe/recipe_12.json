@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "de "
+  ],
+  "key": {
+    "a": "silly_doom_mod:crucibleshard",
+    "b": "minecraft:wither_skeleton_skull",
+    "c": "silly_doom_mod:cruciblehandle",
+    "d": "silly_doom_mod:argent_tube_full",
+    "e": "silly_doom_mod:chainsaw"
+  },
+  "result": {
+    "id": "silly_doom_mod:chainswa",
+    "count": 1
+  }
+}

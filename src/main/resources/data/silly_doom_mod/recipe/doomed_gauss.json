@@ -1,0 +1,28 @@
+{
+  "type": "silly_doom_mod:gun_table",
+  "result": {
+    "id": "silly_doom_mod:doomed_gauss"
+  },
+  "ingredients": [
+    {
+      "ingredient": "silly_doom_mod:argent_energy",
+      "count": 20
+    },
+    {
+      "ingredient": "silly_doom_mod:argent_plate",
+      "count": 8
+    },
+    {
+      "ingredient": "minecraft:iron_ingot",
+      "count": 8
+    },
+    {
+      "ingredient": "minecraft:book",
+      "count": 1
+    },
+    {
+      "ingredient": "silly_doom_mod:argent_tube_full",
+      "count": 1
+    }
+  ]
+}

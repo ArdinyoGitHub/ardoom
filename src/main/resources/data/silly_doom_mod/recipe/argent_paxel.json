@@ -1,0 +1,17 @@
+{
+  "result": {
+    "id": "silly_doom_mod:argent_paxel"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AQ$",
+    " I ",
+    " I "
+  ],
+  "key": {
+    "I": "minecraft:stick",
+    "$": "silly_doom_mod:argent_axe",
+    "Q": "silly_doom_mod:argent_shovel",
+    "A": "silly_doom_mod:argent_pickaxe"
+  }
+}

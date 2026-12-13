@@ -1,0 +1,8 @@
+{
+  "comparator_output": 0,
+  "description": {
+    "translate": "item.silly_doom_mod.atdoomsgate.desc"
+  },
+  "length_in_seconds": 11.1,
+  "sound_event": "silly_doom_mod:atdoomsgate"
+}

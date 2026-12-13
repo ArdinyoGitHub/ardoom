@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    " a ",
+    " a "
+  ],
+  "key": {
+    "a": "silly_doom_mod:demon_meat"
+  },
+  "result": {
+    "id": "silly_doom_mod:hell_guitar",
+    "count": 1
+  }
+}

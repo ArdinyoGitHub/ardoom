@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "silly_doom_mod:gas_barrel"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#",
+    "$"
+  ],
+  "key": {
+    "#": "minecraft:gunpowder",
+    "$": "minecraft:rotten_flesh"
+  }
+}
