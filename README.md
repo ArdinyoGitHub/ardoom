@@ -3,7 +3,7 @@
 
 > MCDoom by AzureDoom ported to NeoForge 26.1.2/26.3 and merged with LQDM: about 50 demons, Doom weapons, Crucible gear, guitars and the Doom Hell dimension.
 
-![Minecraft](https://img.shields.io/badge/Minecraft-26.1.2-62b47a) ![NeoForge](https://img.shields.io/badge/loader-NeoForge-e68c37) ![Release](https://img.shields.io/github/v/release/ArdinyoGitHub/ardoom)
+![Minecraft](https://img.shields.io/badge/Minecraft-26.3-62b47a) ![neoforge](https://img.shields.io/badge/loader-neoforge-e68c37) ![Release](https://img.shields.io/github/v/release/ArdinyoGitHub/ardoom)
 
 A big Doom mod for Minecraft. It combines my own Doom mod (LQDM) with a port of **[MCDoom](https://github.com/AzureDoom/MCDoom) by AzureDoom**, for NeoForge on Minecraft 26.1.2 and 26.3.
 
